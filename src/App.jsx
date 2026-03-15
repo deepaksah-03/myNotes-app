@@ -29,17 +29,17 @@ const App = () => {
   }
 
   return (
-    <div className="bg-[#1E1E2F] min-h-screen w-full pt-5">
-      <div className="container md:w-[60%] min-h-screen md:mt-5 mx-auto bg-[#504B6B] rounded-lg ">
+    <div className="bg-[#0F172A] min-h-screen w-full pt-5">
+      <div className="container md:w-[60%] min-h-screen md:mt-5 mx-auto bg-[#1E293B] rounded-lg ">
 
         {/* form to filled by the user for their notes */}
         <form action=""
           onSubmit={handleSubmit}
           className='flex flex-col p-5 pt-20 gap-3'>
 
-          <input type="text"
+          <input  type="text"
             placeholder='Enter heading...'
-            className='w-[60%] m-auto p-2 rounded-xl border-1 border-gray-900    placeholder-[#1E1E2F] placeholder-italic placeholder:text-sm focus:outline-none focus:border-blue-500'
+            className='w-[60%] m-auto p-2 rounded-xl border-1 border-gray-900 text-[#F8FAFC]   placeholder-[#F8FAFC] placeholder-italic placeholder:text-sm focus:outline-none focus:border-blue-500'
             onChange={(e) => {
               setTitle(e.target.value)
             }}
@@ -48,7 +48,7 @@ const App = () => {
 
           <textarea name=""
             placeholder='Enter details...'
-            className='w-[60%] md:h-[150px] m-auto p-2 rounded-xl border-1 border-gray-900 placeholder-[#1E1E2F] placeholder-italic placeholder:text-sm focus:outline-none focus:border-blue-500 '
+            className='w-[60%] md:h-[150px] m-auto p-2 rounded-xl border-1 border-gray-900  placeholder-[#F8FAFC] placeholder-italic placeholder:text-sm focus:outline-none focus:border-blue-500 text-[#F8FAFC] '
             onChange={(e) => {
               setDetails(e.target.value)
             }}
@@ -56,7 +56,7 @@ const App = () => {
           />
 
           <button type='submit'
-            className='p-2 md:w-[200px] mx-auto rounded-xl bg-[#C4B5FD]  text-[#1E1E2F] hover:bg-[#A78BFA] hover:cursor-pointer'
+            className='p-2 md:w-[200px] mx-auto rounded-xl bg-[#6366F1]  text-[#F8FAFC] hover:bg-[#A78BFA] hover:cursor-pointer'
           >Add Note</button>
         </form>
 
